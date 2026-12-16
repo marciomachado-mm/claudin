@@ -1,6 +1,6 @@
 {
   "name": "claudin",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "claud(e) + (plug)in: toolkit pessoal de Claude Code. Desenha projetos e a estrutura Claude Code deles, audita, cria e corrige estruturas .claude/ e acompanha as docs oficiais.",
   "author": {
     "name": "Marcio Machado",
