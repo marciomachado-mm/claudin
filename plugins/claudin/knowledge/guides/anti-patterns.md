@@ -10,7 +10,7 @@ da regra; o resto exige leitura e julgamento.
 |---|---|---|---|
 | `agents/` ou `skills/` na raiz do projeto | `.claude/agents/`, `.claude/skills/` | Fora de `.claude/` não são descobertos | `claude-directory.md` |
 | Skill como arquivo solto (`skills/x.md`) | `skills/x/SKILL.md` | A descoberta procura `SKILL.md` dentro de uma pasta; pasta própria também permite arquivos de apoio | `skills.md` (SKILL-001) |
-| Pasta de skill chamada `synced`, em qualquer caixa | Renomear | Nome reservado para skills sincronizadas da claude.ai; a skill é ignorada sem erro | `skills.md` § Reserved name |
+| Pasta de skill chamada `synced` (em qualquer caixa) ou `anthropic-skills`, ou nome começando com `anthropic-skills:` | Renomear | Nomes reservados para skills sincronizadas da claude.ai; fora de plugin, a skill é ignorada sem erro | `skills.md` § Reserved name |
 | Nome de skill com `<`, `>`, espaço invisível ou duplicado | Renomear | O Claude Code recusa o nome e a skill não carrega (fora de plugin) | `skills.md` (SKILL-004) |
 | `commands/` em projeto novo | `skills/` | Commands seguem funcionando e não precisam migrar; skills têm pasta de apoio e mais campos | `skills.md` |
 
@@ -60,7 +60,7 @@ da regra; o resto exige leitura e julgamento.
 | `disallowedTools: Bash(git push *)` esperando bloquear só o push | `permissions.deny` | Especificador em `disallowedTools` remove a tool inteira | `sub-agents.md` (AGENT-005) |
 | `model:` fixo em todo agente | Fixar só onde o trabalho é mecânico; omitir para herdar | O frontmatter ganha do modelo da conversa: fixar `sonnet` rebaixa o agente numa sessão Opus. O critério é quanto julgamento a saída exige, não se o agente só lê | `sub-agents.md` § Choose a model |
 | Campo em snake_case (`max_turns`) | camelCase exato (`maxTurns`) | Campo desconhecido é ignorado sem erro | `sub-agents.md` (AGENT-003) |
-| `autoCompactWindow: 200k` | `200000` | `200k` vira 200, fica abaixo do mínimo de 100000 e é ignorado (v2.1.296+). Armadilha: a variável `CLAUDE_CODE_AUTO_COMPACT_WINDOW` aceita `200k` desde a v2.1.304, o frontmatter não. Com a variável definida, vale a menor janela entre o campo, a variável e o modelo (v2.1.312+) | `sub-agents.md` (AGENT-004), `env-vars.md` |
+| `autoCompactWindow: 200k` | `200000` | O campo pede inteiro puro a partir de 100000; `200k` não é e o valor é ignorado (v2.1.296+). Armadilha: a variável `CLAUDE_CODE_AUTO_COMPACT_WINDOW` aceita `200k` desde a v2.1.304, o frontmatter não. Com a variável definida, vale a menor janela entre o campo, a variável e o modelo (v2.1.312+) | `sub-agents.md` (AGENT-004), `env-vars.md` |
 | Agente de plugin dependendo de `hooks`, `mcpServers` ou `permissionMode` | Copiar o agente para `.claude/agents/` | Esses campos são ignorados em agente de plugin | `sub-agents.md` (AGENT-007) |
 | `CLAUDE.md` de subpasta ou rule com `paths:` acima de 40.000 caracteres | Dividir em rules menores | Arquivo que carrega sob demanda acima do limite só entra pelo começo (janela de 200K; maior com 1M), desde a v2.1.309 | `memory.md` (INSTR-001) |
 | `AGENTS.md` com as instruções e um `CLAUDE.md` (ou `CLAUDE.local.md`) que não o importa | Uma linha `@AGENTS.md` no `CLAUDE.md`, ou o `CLAUDE.md` como link para o `AGENTS.md` | Com algum `CLAUDE.md` no projeto, o padrão lê só o `CLAUDE.md`: o `AGENTS.md` fica de fora sem aviso. Um `CLAUDE.local.md` pessoal basta para isso, desde a v2.1.277 | `memory.md` § AGENTS.md (INSTR-002) |

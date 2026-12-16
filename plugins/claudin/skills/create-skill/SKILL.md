@@ -59,8 +59,10 @@ Escreva o corpo seguindo o guia `writing-for-agents`. Pergunte só o que é deci
 - **Isolamento:** `context: fork` roda num subagente sem a conversa, escolhido em `agent`.
   O padrão é rodar em background; `background: false` espera o resultado no turno
   (v2.1.218+). Só use fork se a skill não precisa conversar
-- **Comandos sem prompt:** `allowed-tools` pré-aprova enquanto a skill roda; não bloqueia
-  outros comandos
+- **Comandos sem prompt:** `allowed-tools` pré-aprova a partir da chamada da skill; não
+  bloqueia outros comandos. A concessão acaba quando o usuário manda uma mensagem depois do
+  turno que chamou a skill, e no modo auto o classificador ainda pode barrar um comando
+  Bash listado (`skills.md` § Pre-approve tools for a skill)
 - **Material grande ou opcional:** arquivos ao lado do `SKILL.md`, referenciados por
   `${CLAUDE_SKILL_DIR}`, em vez de inflar o corpo
 

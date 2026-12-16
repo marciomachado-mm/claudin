@@ -252,7 +252,7 @@ def agent_auto_compact(t: Target) -> Iterator[tuple[Path, str]]:
         if value is None:
             continue
         if not value.isdigit() or int(value) < AUTO_COMPACT_MIN:
-            yield f.path, f"autoCompactWindow '{value}' é ignorado: use inteiro puro a partir de {AUTO_COMPACT_MIN} (200k vira 200)"
+            yield f.path, f"autoCompactWindow '{value}' é ignorado: use inteiro puro a partir de {AUTO_COMPACT_MIN} (sem sufixo como 200k)"
 
 
 @rule(
