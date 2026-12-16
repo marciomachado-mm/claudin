@@ -1,7 +1,7 @@
 {
   "name": "claudin",
   "version": "0.9.0",
-  "description": "claud(e) + (plug)in: toolkit pessoal de Claude Code. Audita, cria e corrige estruturas .claude/ e acompanha as docs oficiais.",
+  "description": "claud(e) + (plug)in: toolkit pessoal de Claude Code. Desenha projetos e a estrutura Claude Code deles, audita, cria e corrige estruturas .claude/ e acompanha as docs oficiais.",
   "author": {
     "name": "Marcio Machado",
     "url": "https://github.com/marciomachado-mm"

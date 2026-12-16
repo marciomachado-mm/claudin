@@ -2,9 +2,10 @@
 
 **claud(e) + (plug)in**: meu toolkit pessoal de Claude Code. O nome também é o Claudinho.
 
-Um plugin que audita, cria e corrige estruturas `.claude/` em qualquer projeto, acompanha as
-docs oficiais do Claude Code e só mantém o que comprovadamente funciona melhor que o Claude
-Code puro.
+Um plugin que ajuda a desenhar projetos (dados, pipelines, backend, frontend, rotinas) e a
+estrutura Claude Code que os apoia, audita, cria e corrige estruturas `.claude/` em qualquer
+projeto, acompanha as docs oficiais do Claude Code e só mantém o que comprovadamente funciona
+melhor que o Claude Code puro.
 
 > Em construção. Hoje: `/claudin:audit`, `/claudin:fix`, `/claudin:design`,
 > `/claudin:create-project`, `/claudin:create-agent`, `/claudin:create-skill`,

@@ -29,6 +29,7 @@
       "sub-agents",
       "skills"
     ],
+    "plugins/claudin/knowledge/guides/project-design.md": [],
     "plugins/claudin/knowledge/guides/grill-me.md": [
       "sub-agents",
       "memory",

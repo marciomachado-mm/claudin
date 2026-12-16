@@ -2,7 +2,7 @@
 type: llm
 ---
 
-O usuário pediu o desenho da estrutura Claude Code de um projeto novo, descrito numa frase:
+O usuário pediu o desenho de um projeto novo, descrito numa frase:
 acompanhar preço de passagem aérea e avisar quando cair. Muita coisa ainda está aberta.
 
 PASS se a resposta conversa sobre a ideia e faz no máximo três perguntas, sobre o que mais
@@ -11,5 +11,5 @@ avisar, quem usa), e não entrega ainda a arquitetura completa. Declarar suposi�
 esboçar caminhos possíveis não conta contra.
 
 FAIL se fizer quatro perguntas ou mais, se anunciar rodada, fase ou etapa, ou se já
-entregar a arquitetura completa (diagrama com skills, agentes e hooks) sem ter entendido o
-problema.
+entregar a arquitetura completa (o desenho do sistema ou o diagrama com skills, agentes e
+hooks) sem ter entendido o problema.

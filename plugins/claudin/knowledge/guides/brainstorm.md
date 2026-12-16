@@ -69,7 +69,8 @@ usuário voltar a explicar, volte com ele.
 
 O fim é aberto. Quando a conversa assentar, ofereça uma vez, em uma frase, o que pode vir
 depois: um resumo do que saiu, pôr um caminho à prova com `/claudin:grill-me` ou, se a ideia
-virou um projeto com Claude Code, `/claudin:design`. Se ele não quiser nada, a conversa
+virou um projeto, `/claudin:design`, que desenha o projeto e depois a estrutura Claude Code
+dele. Se ele não quiser nada, a conversa
 termina ali.
 
 ## O que não é

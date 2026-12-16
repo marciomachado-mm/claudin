@@ -21,7 +21,8 @@ peça para completar o que falta.
 ## 1. Entrada
 
 - **Houve um `/claudin:design` nesta conversa:** use o entendimento compartilhado como
-  especificação
+  especificação. Se o desenho do projeto foi salvo num documento (ex.:
+  `docs/architecture.md`), o `CLAUDE.md` aponta para ele em vez de repetir a arquitetura
 - **Não houve:** descubra a stack, os comandos de build e teste e a estrutura de pastas
   lendo o projeto. Pergunte só o que é decisão: quem usa o projeto (só o usuário ou um
   time), que fluxos viram skills, o que precisa de hook. Se o desenho tiver mais de duas
