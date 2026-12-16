@@ -77,6 +77,10 @@ Confira cada item na seção do evento escolhido:
   `managed-mcp.json`, ou que a sessão use login Team ou Enterprise (API key e
   `CLAUDE_CODE_OAUTH_TOKEN` não contam) (`permissions.md` § mods, `hooks-guide.md`). Para
   algo crítico, diga isso ao usuário
+- **Hook em skill, comando ou subagente não aprova no modo auto:** o `"allow"` de um
+  `PreToolUse` ou `PermissionRequest` definido ali é ignorado; negar continua valendo
+  (v2.1.345+, `permissions.md`). Como o auto é o modo inicial no terminal, hook que existe
+  para aprovar vai em settings
 - **Prompt bloqueado não some do disco:** um `UserPromptSubmit` que bloqueia impede o
   prompt de chegar ao Claude, mas o texto continua no transcript. Hook que barra segredo
   não o mantém fora do disco (`hooks.md` § What a blocked prompt leaves behind)
