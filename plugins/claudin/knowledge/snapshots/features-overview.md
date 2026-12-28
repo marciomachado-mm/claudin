@@ -1,4 +1,4 @@
-<!-- source: https://code.claude.com/docs/en/features-overview.md | updated: 2026-12-15T06:04:02.236335+00:00 -->
+<!-- source: https://code.claude.com/docs/en/features-overview.md | updated: 2026-12-28T19:43:19.957237+00:00 -->
 ---
 agent:
   instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
@@ -245,7 +245,7 @@ Each feature has a different loading strategy and context cost:
 
 Each feature loads at different points in your session. The tabs below explain when each one loads and what goes into context.
 
-![Context loading: CLAUDE.md loads at session start and stays in every request. MCP tool names load at start with full schemas deferred until use. Skills load descriptions at start, full content on invocation. Subagents get isolated context. Hooks run externally.](https://mintcdn.com/claude-code/ikqp3_70mqIahteV/images/context-loading.svg?fit=max\&auto=format\&n=ikqp3_70mqIahteV\&q=85\&s=aab139e750494a237ae2e0c8f9139b0a)
+![Context loading: CLAUDE.md loads at session start and stays in every request. MCP tool names load at start with full schemas deferred until use. Skills load descriptions at start, full content on invocation. Subagents get isolated context. Hooks run externally.](https://mintcdn.com/claude-code/gL7ZNMqlDOLl_1GR/images/context-loading.svg?fit=max\&auto=format\&n=gL7ZNMqlDOLl_1GR\&q=85\&s=58de81c4e5e3037d22826e38819f4244)
 
 > [tab] CLAUDE.md
 >
@@ -307,7 +307,7 @@ Each feature loads at different points in your session. The tabs below explain w
 >
 > **What loads:** Fresh, isolated context containing:
 >
-> * The agent's own system prompt, not the Claude Code system prompt
+> * The agent's own system prompt
 > * Full content of skills listed in the agent's `skills:` field
 > * CLAUDE.md and git status. The built-in Explore and Plan agents [start with neither](https://code.claude.com/docs/en/sub-agents.md#what-loads-at-startup), and an agent whose definition sets [`omitClaudeMd`](https://code.claude.com/docs/en/sub-agents#supported-frontmatter-fields) starts without the user, project, and local CLAUDE.md files.
 > * Whatever context the lead agent passes in the prompt
